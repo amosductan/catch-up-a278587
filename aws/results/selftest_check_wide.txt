@@ -1,0 +1,2 @@
+n=21 value=1 best_first_moves=[3]
+n=22 value=1 best_first_moves=[2]

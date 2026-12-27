@@ -1,0 +1,11 @@
+{"n": 21, "seconds": 36.1, "peak_gib": 0.156, "returncode": 0, "finished_at": "2026-12-27T00:08:53", "status": "ok", "line": "n=21 value=1 first_moves=[3]"}
+{"n": 22, "seconds": 34.2, "peak_gib": 0.156, "returncode": 0, "finished_at": "2026-12-27T00:09:28", "status": "ok", "line": "n=22 value=1 first_moves=[2]"}
+{"n": 23, "seconds": 39.2, "peak_gib": 0.16, "returncode": 0, "finished_at": "2026-12-27T00:10:07", "status": "ok", "line": "n=23 value=0 first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]"}
+{"n": 24, "seconds": 43.5, "peak_gib": 0.18, "returncode": 0, "finished_at": "2026-12-27T00:10:50", "status": "ok", "line": "n=24 value=0 first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]"}
+{"n": 25, "seconds": 49.7, "peak_gib": 0.171, "returncode": 0, "finished_at": "2026-12-27T00:11:40", "status": "ok", "line": "n=25 value=1 first_moves=[3]"}
+{"n": 26, "seconds": 54.1, "peak_gib": 0.19, "returncode": 0, "finished_at": "2026-12-27T00:12:34", "status": "ok", "line": "n=26 value=1 first_moves=[2]"}
+{"n": 27, "seconds": 46.0, "peak_gib": 0.311, "returncode": 0, "finished_at": "2026-12-27T00:13:20", "status": "ok", "line": "n=27 value=0 first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]"}
+{"n": 28, "seconds": 56.9, "peak_gib": 0.466, "returncode": 0, "finished_at": "2026-12-27T00:14:17", "status": "ok", "line": "n=28 value=0 first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]"}
+{"n": 29, "seconds": 64.6, "peak_gib": 0.414, "returncode": 0, "finished_at": "2026-12-27T00:15:22", "status": "ok", "line": "n=29 value=1 first_moves=[3]"}
+{"n": 30, "seconds": 102.9, "peak_gib": 0.664, "returncode": 0, "finished_at": "2026-12-27T00:17:05", "status": "ok", "line": "n=30 value=1 first_moves=[2]"}
+{"n": 31, "seconds": 184.9, "peak_gib": 2.335, "returncode": 0, "finished_at": "2026-12-27T00:20:09", "status": "ok", "line": "n=31 value=0 first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]"}

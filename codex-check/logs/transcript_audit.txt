@@ -1,0 +1,32 @@
+== rollout-2026-12-26T23-34-10-01a2b5c7-0b86-7f73-bb41-837f9485d1fd.jsonl
+   tool calls: 3
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): none
+   forbidden-word hits: 0
+== rollout-2026-12-26T23-35-08-01a2b5c7-eeed-78e2-98c7-a625495debba.jsonl
+   tool calls: 10
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): none
+   forbidden-word hits: 0
+== rollout-2026-12-26T23-36-47-01a2b5c9-6fed-7600-88f9-f2a86428e50a.jsonl
+   tool calls: 79
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): none
+   forbidden-word hits: 0
+== rollout-2026-12-26T23-55-47-01a2b5da-d78d-7213-9ec3-d4af5adce5a3.jsonl
+   tool calls: 5
+   paths outside work folder: ['c:/8192}']
+   programs referenced: none
+   folder escapes (.., ~, home variables): none
+   forbidden-word hits: 0
+RESULT: READ THE ITEMS ABOVE (4 transcript(s))
+== rollout-2026-12-27T00-38-17-01a2b601-bf58-79e2-b746-b7a536b8043e.jsonl
+   tool calls: 8
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): ['$env:PYTHONDONTWRITEBYTECODE']
+   forbidden-word hits: 0
+RESULT: READ THE ITEMS ABOVE (1 transcript(s))

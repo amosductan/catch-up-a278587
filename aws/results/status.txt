@@ -1,0 +1,24 @@
+2026-12-27T02:31:16Z boot: 32 cpus, 246 GiB, cap 2340 min
+2.4.6 0.68.1
+2026-12-27T02:31:54Z selftest PASS
+2026-12-27T02:31:54Z start main n=35
+2026-12-27T03:02:43Z main n=35 value=0 best_first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 
+2026-12-27T03:02:43Z start check n=35
+2026-12-27T03:43:21Z check n=35 value=0 best_first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 
+2026-12-27T03:43:21Z AGREE n=35
+2026-12-27T03:43:21Z start main n=36
+2026-12-27T04:42:24Z main n=36 value=0 best_first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 
+2026-12-27T04:42:24Z start check n=36
+2026-12-27T05:59:58Z check n=36 value=0 best_first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 
+2026-12-27T05:59:58Z AGREE n=36
+2026-12-27T05:59:58Z start main n=37
+2026-12-27T07:00:21Z main n=37 value=1 best_first_moves=[1] seconds=3622.7
+2026-12-27T07:00:21Z start check n=37
+2026-12-27T07:58:54Z check n=37 value=1 best_first_moves=[1] seconds=3513.2
+2026-12-27T07:58:54Z AGREE n=37
+2026-12-27T07:58:54Z start main n=38
+2026-12-27T09:54:29Z main n=38 value=1 best_first_moves=[2] seconds=6933.9
+2026-12-27T09:54:29Z start check n=38
+2026-12-27T11:48:16Z check n=38 value=1 best_first_moves=[2] seconds=6827.2
+2026-12-27T11:48:16Z AGREE n=38
+2026-12-27T11:48:16Z ALL DONE; powering off in 45 minutes
