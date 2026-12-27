@@ -1,0 +1,7 @@
+08:56 ET ok cpu 0.06 h, written 6.4 GiB, read 4.6 GiB, rss 2.44 GiB, C: free 282 GB
+09:26 ET ok cpu 1.71 h, written 145.0 GiB, read 425.1 GiB, rss 2.88 GiB, C: free 225 GB
+09:56 ET ok cpu 3.32 h, written 224.7 GiB, read 800.0 GiB, rss 2.96 GiB, C: free 215 GB
+10:26 ET ok cpu 5.15 h, written 285.2 GiB, read 1133.4 GiB, rss 2.91 GiB, C: free 211 GB
+11:01 ET ok cpu 7.47 h, written 334.3 GiB, read 1398.1 GiB, rss 2.80 GiB, C: free 217 GB
+11:31 ET ok cpu 8.37 h, written 343.4 GiB, read 1439.4 GiB, rss 2.73 GiB, C: free 217 GB
+11:46 ET EXIT solver ended. Last runner line: {"n": 39, "seconds": 10040.1, "peak_gib": 2.987, "returncode": 0, "finished_at": "2026-12-27T11:43:04", "status": "ok", "line": "n=39 value=0 first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]"}

@@ -18,7 +18,7 @@ off = int(re.search(r"%O A278587 (\d+)", seq)[1]); terms = [int(x) for x in re.s
 published = {off + i: v for i, v in enumerate(terms)}
 # ours: every log this project keeps; all sources for an n must agree among themselves
 ours = {}; conflict = set()
-srcs = ["aws/expected_small.txt", "run_21_30.log", "layers_check_21_30.log", "layers_25_33.log", "layers_31_33.log", "layers_34.log", "layers_check_31_34.log"]
+srcs = ["aws/expected_small.txt", "run_21_30.log", "layers_check_21_30.log", "layers_25_33.log", "layers_31_33.log", "layers_34.log", "layers_check_31_34.log", "layers_disk_27_34.log", "aws/results/disk_run/disk_39.log"]
 srcs += [str(p.relative_to(CU)).replace("\\", "/") for p in sorted((CU / "aws" / "results").glob("main_*.log")) + sorted((CU / "aws" / "results").glob("check_*.log"))]
 for s in srcs:
     p = CU / s
@@ -33,13 +33,14 @@ for n, d in ours.items():
 st = CU / "aws" / "results" / "status.txt"
 agree_lines = {int(x) for x in re.findall(r"AGREE n=(\d+)", st.read_text(encoding="utf-8", errors="replace"))} if st.exists() else set()
 def unconfirmed(n): return n >= 35 and n not in agree_lines
-ONE = "ours not yet confirmed (matches our one solver so far)"
+ONE = "agrees with our one solver for this n (two solvers in all)"
 # codex: the Claude-run log for 3..20 and the runner log above that
 codex = parse(H / "claude_run_3_20.log"); notreached = {}
 for l in (H / "runner_log.jsonl").read_text().splitlines():
     r = json.loads(l)
     if r["status"] == "ok": codex.update(parse_line := {int(LINE.search(r["line"])[1]): (int(LINE.search(r["line"])[2]), tuple(int(x) for x in LINE.search(r["line"])[3].split(",") if x.strip()))})
     else: notreached[r["n"]] = r.get("reason", r["status"])
+notreached = {n: why for n, why in notreached.items() if n not in codex}  # a later run may have finished it
 rows = []
 top = max(list(ours_final) + list(codex) + list(published))
 for n in range(off, top + 1):
@@ -71,7 +72,7 @@ summary = (f"Codex solver reached n = {min(reached)}..{max(reached)} with no gap
            f"Published terms (n = {off}..{off + len(terms) - 1}): {sum(r['vs_published'] == 'agrees' for r in rows)} agree, {sum(r['vs_published'] == 'DISAGREES' for r in rows)} disagree, {sum(r['vs_published'] == 'not reached' for r in rows)} not reached.\n"
            f"Against this project's values: {sum(r['vs_ours_value'] == 'agrees' for r in rows)} agree, {sum(r['vs_ours_value'] == 'DISAGREES' for r in rows)} disagree. First moves: {sum(r['vs_ours_first_moves'] == 'agrees' for r in rows)} agree, {sum(r['vs_ours_first_moves'] == 'DISAGREES' for r in rows)} disagree.\n"
            f"Not reached: {[r['n'] for r in rows if r['codex_value'] is None]} {notreached}.\nDisagreements: {dis or 'none'}.  Our logs in conflict with each other: {sorted(conflict) or 'none'}.\n"
-           f"Not yet confirmed on our side (no AGREE line in aws/results/status.txt): {[r['n'] for r in rows if r['vs_ours_value'] == ONE] or 'none'}.\n"
+           f"One solver of ours only, so Codex plus ours is two solvers (no AGREE line in aws/results/status.txt): {[r['n'] for r in rows if r['vs_ours_value'] == ONE] or 'none'}.\n"
            f"Agreement from n = {off} with no break up to X = {X}.\n")
 def cell(v): return "" if v is None or (isinstance(v, float) and v != v) else str(int(v)) if isinstance(v, float) else str(v)
 md = "| " + " | ".join(t.columns) + " |\n|" + "---|" * len(t.columns) + "\n" + "\n".join("| " + " | ".join(cell(v) for v in r) + " |" for r in t.itertuples(index=False))

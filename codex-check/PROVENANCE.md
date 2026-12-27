@@ -2,16 +2,18 @@
 
 ## Result
 
-**Agreement for every n from 3 to 38.** Codex's solver, run by an outside runner one n at a time, returned a
-value and a first-move list for every n from 3 to 38 with no gap. `compare.py` gives, per n:
+**Agreement for every n from 3 to 39.** Codex's solver, run by an outside runner one n at a time, returned a
+value and a first-move list for every n from 3 to 39 with no gap. `compare.py` gives, per n:
 
 | | agrees | disagrees | not reached |
 |---|---|---|---|
 | 18 published OEIS terms, n = 3..20 | 18 | 0 | 0 |
 | This project's values, n = 3..38 | 36 | 0 | 0 |
 | This project's first-move lists, n = 3..38 | 36 | 0 | 0 |
+| This project's one solver that reaches n = 39 (value and first-move list) | 1 | 0 | 0 |
 
-n = 39 was **not reached**: the runner stopped it at the 2-hour limit (peak 2.96 GiB). Nothing above 39 was tried.
+n = 39 was stopped at a 2-hour limit on the first try and finished on a second try with an 8-hour limit
+(2 h 47 min, peak 2.99 GiB). For n = 39 that makes two solvers in all, not three. Nothing above 39 was tried.
 First moves have no published source, so agreement there is agreement with this project's solvers only.
 Full table: `COMPARISON.md`. The comparison was made by the Claude session, not by Codex, which never saw this
 project's values.

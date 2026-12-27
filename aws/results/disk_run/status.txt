@@ -1,0 +1,9 @@
+2026-12-27T19:23:37Z boot: 32 cpus, 123 GiB,  247G free, cap 360 min
+2.4.6 0.68.1 0.26.0
+2026-12-27T19:24:04Z solver sha256 2c6a16686b1bacad2188b6fe53a7bd190b7e2006971f4fc0e57cd11c54b6d987
+2026-12-27T19:33:38Z selftest PASS (n = 3..26, two layouts)
+2026-12-27T19:34:51Z test script: ALL PASS
+2026-12-27T19:34:51Z start disk n=39
+2026-12-27T20:37:46Z disk n=39 value=0 best_first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] seconds=3774.6
+2026-12-27T20:37:46Z RESULT n=39
+2026-12-27T20:37:46Z ALL DONE; powering off in 45 minutes

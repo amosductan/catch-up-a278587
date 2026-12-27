@@ -1,0 +1,15 @@
+PASS known answers n=3..26 top-bits 6 low-bits 5 zlib | 24 of 24 lines
+PASS known answers n=3..26 top-bits 0 low-bits 13 none | 24 of 24 lines
+PASS known answers n=14..20 top-bits 10 low-bits 2 zstd | 7 of 7 lines
+SKIP known answers n=19..24 top-bits 9 low-bits 9 lz4 | package not installed
+PASS zstd: solver was stopped twice mid-size | after sizes 11, 14
+PASS zstd: resume with a changed setting is refused
+PASS zstd: a damaged group file stops the run
+PASS zstd: resumed run gives the logged n = 27 line | ['n=27 value=0 best_first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 
+PASS zstd: scratch files removed at the end
+PASS none: solver was stopped twice mid-size | after sizes 11, 14
+PASS none: resume with a changed setting is refused
+PASS none: a damaged group file stops the run
+PASS none: resumed run gives the logged n = 27 line | ['n=27 value=0 best_first_moves=[1, 2, 3, 4, 5, 6, 7, 8, 9, 
+PASS none: scratch files removed at the end
+ALL PASS
