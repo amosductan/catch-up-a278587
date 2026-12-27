@@ -49,10 +49,10 @@ project's values.
   plain minimax Codex wrote. Rerun by the Claude session after the rework: pass.
 - n = 3..20: `claude_run_3_20.log`, run by the Claude session with the final solver.
 - n = 21..39: `runner_log.jsonl`, from a runner script that is not in this public copy: one process per n, process-tree
-  memory polled every half second, limits 4 GiB and 2 hours per n. "Peak" here is working set (memory in RAM)
-  for the process tree; the spill file on disk and the system's file cache are not in it. Largest peak for a finished n was 2.64 GiB
-  (n = 38, 96 minutes). n = 36 to 38 spilled pages to a temporary file on disk (about 11 GB seen at n = 36).
-  27 Dec, 12:42 to 6:13 AM ET, on the laptop while other jobs were running, so the times are upper bounds.
+  memory polled every half second, limits 4 GiB and 2 hours per n (8 hours for the second try at n = 39). "Peak" here is working set (memory in RAM)
+  for the process tree; the spill file on disk and the system's file cache are not in it. Largest peak for a finished n was 2.99 GiB
+  (n = 39, 2 h 47 min; n = 38 took 96 minutes with 2.64 GiB). n = 36 to 38 spilled pages to a temporary file on disk (about 11 GB seen at n = 36).
+  27 Dec, 12:42 to 6:13 AM ET for n = 21..38 and 8:56 to 11:43 AM ET for n = 39, on the laptop while other jobs were running, so the times are upper bounds.
 - `logs/old_solver_*`: the first version of the solver (before the 4 GiB rework), n = 3..31 under an 8 GiB
   limit. Same values and first moves as the final solver for every n both ran. Kept for the record only;
   `compare.py` does not read them.

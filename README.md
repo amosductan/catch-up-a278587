@@ -39,7 +39,7 @@ n = 3..20: 0, 0, 1, 1, 0, 0, -1, -1, 0, 0, 1, -1, 0, 0, 1, -1, 0, 0. The live oe
 
 Things the table shows and does not prove beyond n = 38: every n with an even total (n = 0 or 3
 mod 4) is a draw (that all such n are draws is an open conjecture from the 2015 paper; the terms
-agree with it through n = 36, the last even total computed), and player 1 has won every odd-total n since 21. The winning first move is not a
+agree with it through n = 36, the last even total in the table; n = 39, also an even total and a draw, is above the table with two solvers), and player 1 has won every odd-total n since 21. The winning first move is not a
 fixed pattern: it is 3 at n = 21, 25, 29 but 1 at n = 33 and 37.
 
 Prior work, checked 2026-12-27: MathWorld's Catch-Up page (last updated 2026-12-22) says optimal play
