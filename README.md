@@ -53,6 +53,7 @@ was wrong. These came first:
 |---|---|---|
 | Bernhard von Stengel, LSE ([seminar abstract](https://www.lse.ac.uk/Mathematics/assets/documents/Events-Archive/CGO-PhD/PhD-Seminar-on-Combinatorics-2019-update.pdf#page=5)) | 22 Feb 2019 | Optimal play computed to n = 34: a draw at every even total, and a player 1 win at every odd total from n = 21, with a first move of at most 3. Also a proof that a winning first move is unique |
 | Tim Erickson ([catchup-exact](https://github.com/t1merickson/catchup-exact)) | 24 Jul 2026 | Exact values for n = 21..28, with code |
+| Kuberwastaken ([c5-k4](https://github.com/Kuberwastaken/c5-k4)) | Aug 2026 | Exact draws at n = 23 and 24 |
 | Brandon Yee ([math-research](https://github.com/brandonyee-cs/math-research/tree/HEAD/results/catch-up-conjecture-lean)) | 4 Dec 2026 | Exact values for n = 21..25, a draw at every even total through n = 39, with code, and a Lean proof of the draw conjecture for n up to 16 |
 
 The values here agree with all of them. So n = 21..36 and n = 39 are independent confirmations, and n = 37 and 38 are the
