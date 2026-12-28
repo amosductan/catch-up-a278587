@@ -1,11 +1,13 @@
 # Catch-Up game values: OEIS A278587 extended from n = 20 to n = 38
 
-Amos Ductan, 2026-12-27. Code, logs and data: MIT (`LICENSE`). Text: CC BY 4.0. Details: `LICENSE-TEXT.md`.
+Amos Ductan, 2026-12-28. Code, logs and data: MIT (`LICENSE`). Text: CC BY 4.0. Details: `LICENSE-TEXT.md`.
 
 The programs here were written by AI systems (Anthropic's Claude, and OpenAI Codex for the third solver)
 working at my direction; I chose the problem, the checks and what to claim.
 
-Status (2026-12-27): eighteen new terms computed. Each was confirmed by a second solver of a different
+Status (2026-12-28): eighteen terms beyond the OEIS entry computed. Most of these results were already known
+from earlier work (see "Prior work" below); n = 37 and 38 are the only two for which no earlier public result was
+found. Each of the eighteen was confirmed by a second solver of a different
 design, and then by a third solver written separately by a different AI system (OpenAI Codex) from the
 paper and the published terms. Submitted to the OEIS on 2026-12-27; awaiting editor review.
 
@@ -15,7 +17,8 @@ The Codex solver (`codex-check/solver.py`) finished n = 39 on the laptop in 2 ho
 solver, finished it on a rented 32-core machine in 63 minutes (`aws/results/disk_run/disk_39.log`) and gives the
 same value and the same first-move list. That is two solvers of different design by two different AI systems;
 the two layered solvers that back n = 21..38 cannot reach n = 39. a(39) has not been submitted to the OEIS and is
-not in the table below, which holds the terms with three solvers behind them.
+not in the table below, which holds the terms with three solvers behind them. Brandon Yee had already reported the
+draw at n = 39 on 2026-12-04.
 
 ## The game
 Catch-Up (A. Isaksen, M. S. Ismail, S. J. Brams and A. Nealen, "Catch-Up: A Game in Which the Lead
@@ -42,13 +45,26 @@ mod 4) is a draw (that all such n are draws is an open conjecture from the 2015 
 agree with it through n = 36, the last even total in the table; n = 39, also an even total and a draw, is above the table with two solvers), and player 1 has won every odd-total n since 21. The winning first move is not a
 fixed pattern: it is 3 at n = 21, 25, 29 but 1 at n = 33 and 37.
 
-Prior work, checked 2026-12-27: MathWorld's Catch-Up page (last updated 2026-12-22) says optimal play
-has been checked by search through N = 20 and gives no game value above that. It cites one later
-result, Cowgill, "Two Nonloss Theorems for Near-Largest Replies in Catch-Up" (Palomar Registry,
-2026-12-04), described there as showing player 1 can avoid losing after two specific replies, which
-is not a game value. That note itself was not read here. The 2015 paper (section 3.1) also explored n = 23, 24, 27
-and 28 by Monte Carlo tree search and reports no contradiction of its conjecture; that is sampling, not an exact
-value. No published exact value for n > 20 was found.
+## Prior work
+**Correction, 2026-12-28.** Earlier versions of this file said that no published exact value for n > 20 was found. That
+was wrong. These came first:
+
+| Who | When | What was reported |
+|---|---|---|
+| Bernhard von Stengel, LSE ([seminar abstract](https://www.lse.ac.uk/Mathematics/assets/documents/Events-Archive/CGO-PhD/PhD-Seminar-on-Combinatorics-2019-update.pdf#page=5)) | 22 Feb 2019 | Optimal play computed to n = 34: a draw at every even total, and a player 1 win at every odd total from n = 21, with a first move of at most 3. Also a proof that a winning first move is unique |
+| Tim Erickson ([catchup-exact](https://github.com/t1merickson/catchup-exact)) | 24 Jul 2026 | Exact values for n = 21..28, with code |
+| Brandon Yee ([math-research](https://github.com/brandonyee-cs/math-research/tree/HEAD/results/catch-up-conjecture-lean)) | 4 Dec 2026 | Exact values for n = 21..25, a draw at every even total through n = 39, with code, and a Lean proof of the draw conjecture for n up to 16 |
+
+The values here agree with all of them. So n = 21..36 and n = 39 are independent confirmations, and n = 37 and 38 are the
+only sizes for which no earlier public result was found. Even those may not be first: the
+[Catch-Up Research repository](https://github.com/bocowgill-collaborations/catch-up-research/blob/HEAD/docs/sources.md)
+says von Stengel privately reported computations through n = 38 in May 2024. None of these programs was rerun here.
+
+MathWorld's Catch-Up page (last updated 2026-12-22, read 2026-12-27) says optimal play has been checked by search
+through N = 20. It cites Cowgill, "Two Nonloss Theorems for Near-Largest Replies in Catch-Up" (Palomar Registry,
+2026-12-04), described there as showing player 1 can avoid losing after two specific replies, which is not a game
+value. That note itself was not read here. The 2015 paper (section 3.1) also explored n = 23, 24, 27 and 28 by Monte
+Carlo tree search and reports no contradiction of its conjecture; that is sampling, not an exact value.
 
 ## How it was checked
 
