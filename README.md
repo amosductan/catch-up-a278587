@@ -2,6 +2,8 @@
 
 Amos Ductan, 2026-12-28. Code, logs and data: MIT (`LICENSE`). Text: CC BY 4.0. Details: `LICENSE-TEXT.md`.
 
+Archived copy (Zenodo): https://doi.org/10.5281/zenodo.25739053
+
 The programs here were written by AI systems (Anthropic's Claude, and OpenAI Codex for the third solver)
 working at my direction; I chose the problem, the checks and what to claim.
 
